@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
 import About from "@/components/About";
+import Showcase from "@/components/Showcase";
 import Stats from "@/components/Stats";
 import AppCTA from "@/components/AppCta";
 import Contact from "@/components/Contact";
@@ -15,6 +16,7 @@ export default function Home() {
         <Hero />
         <Services />
         <About />
+        <Showcase />
         <Stats />
         <AppCTA />
         <Contact />
